@@ -1,0 +1,137 @@
+/* Font Face Declaration */
+@font-face {
+  font-family: 'CursorGothic';
+  src: url('../assets/CursorGothic_Regular-s.p.a361088d.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Dark Mode Color Variables */
+:root {
+  --color-theme-bg: #14120b;
+  --color-theme-fg: #edecec;
+  --color-theme-fg-02: #d7d6d5;
+  --color-theme-card-hex: #1b1913;
+  --color-theme-card-rgb: 27 29 39;
+  --color-theme-card-01-hex: #1d1b15;
+  --color-theme-card-02-hex: #201e18;
+  --color-theme-card-03-hex: #26241e;
+  --color-theme-card-04-hex: #2b2923;
+
+
+  /* Shadow Colors */
+  --shadow-sm: rgba(0, 0, 0, 0.3);
+  --shadow-md: rgba(0, 0, 0, 0.4);
+  --shadow-lg: rgba(0, 0, 0, 0.5);
+  --shadow-xl: rgba(0, 0, 0, 0.6);
+
+}
+
+/* Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+  color: #edecec;
+  font-family: 'CursorGothic', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+}
+
+
+
+body {
+  background-color: var(--color-theme-bg);
+  color: var(--color-theme-fg);
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  position: relative;
+}
+
+ul,
+li {
+   margin: 0;
+  padding: 0;
+}
+
+
+/* re use  */
+.btn {
+  background-color: var(--color-theme-fg);
+  color: #14120b;
+  cursor: pointer;
+  font-size: .875rem;
+  padding: .4em .75em .42em;
+  border-radius: 3.40282e38px;
+  justify-content: center;
+  align-items: center;
+  line-height: 1;
+  display: inline-flex;
+}
+
+.btn:hover {
+  background-color: color-mix(in oklab, var(--color-theme-fg)75%, transparent);
+}
+
+/* ------------------------------------------------- */
+
+
+.btn-ghost {
+  border: 1px solid color-mix(in oklab, var(--color-theme-fg) 20%, transparent);
+  cursor: pointer;
+  font-size: .875rem;
+  padding: .4em .75em .42em;
+  background-color: #0000;
+  border-radius: 3.40282e38px;
+  justify-content: center;
+  align-items: center;
+  line-height: 1;
+  display: inline-flex;
+}
+
+
+.btn-ghost:hover {
+  color: color-mix(in oklab, var(--color-theme-fg)75%, transparent);
+}
+
+
+/* ------------------------------------------------------------- */
+
+
+.large-btn {
+  background-color: var(--color-theme-fg);
+  color: var( --color-theme-bg);
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 1rem;
+  padding: .78em 1.35em .8em;
+  border-radius: 3.40282e38px;
+  justify-content: center;
+  align-items: center;
+  line-height: 1;
+  display: inline-flex;
+}
+
+
+.btn-icon {
+    padding-inline-start: .25em;
+    display: inline-flex;
+}
+
+.download-icon {
+  width: 10px;
+  height: auto;
+  color: var(--color-theme-bg);
+}
+
+.large-btn:hover {
+  background-color: #d7d6d5;
+  color: #14120b;
+}
+
+
+/* --------------------------------------------- */
+
