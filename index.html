@@ -9,7 +9,7 @@
     <link rel="stylesheet" href="style/style.css">
 </head>
 
-<body>
+<body class="relative">
     <header class="header-container container">
         <div class="header-logo">
             <svg fill="none" class="w-[95.37px] lg:w-[95.75px]" viewBox="0 0 2193 545"
@@ -45,23 +45,27 @@
                 <li><a href="/features">Features</a></li>
                 <li><a href="/enterprise">Enterprise</a></li>
                 <li><a href="/pricing">Pricing</a></li>
-                <li><a href="/changelog">Resources</a>
+                <li class="nav-item-dropdown">
+                    <a href="/changelog" class="nav-link-with-dropdown">
+                        Resources
 
-                    <!-- <button type="button" aria-label="Expand Menu" aria-expanded="false">
-                        <span aria-hidden="true">↓</span>
-                    </button>
-
-                    <div>
-                        <div>
-                            <ul>
+                    </a>
+                    <div class="dropdown-menu">
+                        <div class="dropdown-menu-content">
+                            <ul class="dropdown-menu-column">
                                 <li><a href="/changelog">Changelog</a></li>
-                                <li><a href="/blog">Blog</a>
+                                <li><a href="/docs">Docs</a></li>
+                                <li><a href="/learn" class="external-link">Learn</a></li>
+                                <li><a href="/forum" class="external-link">Forum</a></li>
+                            </ul>
+                            <ul class="dropdown-menu-column">
+                                <li><a href="/blog">Blog</a></li>
                                 <li><a href="/community">Community</a></li>
                                 <li><a href="/workshops">Workshops</a></li>
                                 <li><a href="/careers">Careers</a></li>
                             </ul>
                         </div>
-                    </div> -->
+                    </div>
                 </li>
             </ul>
         </nav>
@@ -83,7 +87,7 @@
             </a>
         </div>
         <div class="hero-container-image container">
-            <img alt="hero-image" src="/assets/asset-bg.webp" />
+            <img alt="hero-image" src="/assets/bg-asset-1.png" />
         </div>
         <div class="hero-container-collabration container">
             <h5>Trusted every day by millions of professional developers.</h5>
@@ -121,12 +125,12 @@
                 <a href="#demo-url" class="btn-cta">Learn about Agent →</a>
             </div>
             <div class="hero-container-agent-right">
-                <img src="/assets/2nd-bg.webp" alt="2nd-bg" />
+                <img src="/assets/pre2.png" alt="preview 2" />
             </div>
         </div>
         <div class="hero-container-agent container">
             <div class="hero-container-agent-right ">
-                <img src="/assets/3rd-bg.png" alt="2nd-bg" />
+                <img src="/assets/pre3.png" alt="preview 3" />
             </div>
             <div class="hero-container-agent-left ">
                 <h3>Magically accurate autocomplete</h3>
@@ -142,7 +146,7 @@
                 <a href="#demo-url" class="btn-cta">Learn about Cursor's ecosystem →</a>
             </div>
             <div class="hero-container-agent-right">
-                <img src="/assets/bg-4.webp" alt="bg-4" />
+                <img src="/assets/pre4.png" alt="preview 4" />
             </div>
         </div>
 
@@ -274,13 +278,17 @@
                     <h3>Access the best models</h3>
                     <p>Choose between every cutting-edge model from OpenAI, Anthropic, Gemini, and xAI.</p>
                     <span class="btn-tertiary">Explore models ↗</span>
-                    <div class="card-placeholder"></div>
+                    <div class="card-placeholder">
+                        <img src="/assets/card1.png" alt="card 1" />
+                    </div>
                 </div>
                 <div class="hero-container-new-features-card">
                     <h3>Complete codebase understanding</h3>
                     <p>Cursor learns how your codebase works, no matter the scale or complexity.</p>
                     <span class="btn-tertiary">Learn about semantic search ↗</span>
-                    <div class="card-placeholder"></div>
+                    <div class="card-placeholder">
+                        <img src="/assets/card2.png" alt="card 2" />
+                    </div>
                 </div>
                 <div class="hero-container-new-features-card">
                     <h3>Develop enduring software</h3>
@@ -326,17 +334,17 @@
             <a href="/changelog" class="btn-cta">See what's new in Cursor →</a>
         </div>
 
-        <div class="hero-container-cta-join container">
-            <div class="hero-container-cta-join-content">
 
-                <h2>Cursor is an applied team focused on building the future of coding.</h2>
-                <a class="large-btn" href="#join-us">
-                    Join us →
-                </a>
+        <div class="hero-container-footer container">
+            <div class="hero-container-footer-left">
+                <h3>Cursor is an applied research team focused on building the future of software development.</h3>
+                <a href="#demo-url" class="btn-cta">Join us →</a>
             </div>
-
-            <img src="/assets/homepage-team-photo.webp" alt="homepage-team-photo-2" />
+            <div class="hero-container-footer-right">
+                <img src="/assets/homepage-team-photo.webp" alt="homepage-team-photo-2" />
+            </div>
         </div>
+
 
         <div class="hero-containe-recent-highlights-container">
             <div class="container hero-containe-recent-highlights">
