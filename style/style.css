@@ -1,5 +1,5 @@
 .container {
-    max-width: 1300px;
+    max-width: var(--size-container-max);
     width: 100%;
     margin-inline: auto;
 }
@@ -14,13 +14,13 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    height: 52px;
+    height: var(--size-header-height);
     width: 100%;
     margin-top: 2px;
     position: sticky;
     top: 0;
     left: 0;
-    z-index: 1000;
+    z-index: var(--z-index-dropdown);
     background-color: var(--color-theme-bg);
 }
 
@@ -41,10 +41,10 @@
 
 .header-nav-list a {
     cursor: pointer;
-    font-size: .875rem;
+    font-size: var(--font-size-xs);
     padding-inline: calc(calc(10rem/16)*1.5);
     padding-block: 5.6px 7px;
-    background-color: #0000;
+    background-color: var(--color-transparent);
     display: inline-flex;
 }
 
@@ -62,13 +62,13 @@
 .nav-link-with-dropdown {
     display: inline-flex;
     align-items: center;
-    gap: 4px;
+    gap: var(--spacing-xs);
 }
 
 .dropdown-arrow {
     width: 12px;
     height: 12px;
-    transition: transform 0.2s ease;
+    transition: transform var(--transition-fast) ease;
     flex-shrink: 0;
 }
 
@@ -80,18 +80,18 @@
     position: absolute;
     top: 100%;
     left: 0;
-    margin-top: 8px;
+    margin-top: var(--spacing-sm);
     background-color: var(--color-theme-card-hex);
     border: 1px solid color-mix(in oklab, var(--color-theme-fg) 15%, transparent);
-    border-radius: 8px;
-    padding: 8px;
+    border-radius: var(--spacing-sm);
+    padding: var(--spacing-sm);
     min-width: 320px;
     opacity: 0;
     visibility: hidden;
-    transform: translateY(-8px);
-    transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
-    z-index: 1000;
+    transform: translateY(calc(var(--spacing-sm) * -1));
+    transition: opacity var(--transition-fast) ease, transform var(--transition-fast) ease, visibility var(--transition-fast) ease;
+    box-shadow: 0 var(--spacing-xs) var(--spacing-md) var(--shadow-sm);
+    z-index: var(--z-index-dropdown);
 }
 
 .nav-item-dropdown:hover .dropdown-menu {
@@ -124,8 +124,8 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 8px 12px;
-    font-size: .875rem;
+    padding: var(--spacing-sm) var(--spacing-md);
+    font-size: var(--font-size-xs);
     text-decoration: none;
     white-space: nowrap;
 }
@@ -144,7 +144,7 @@
     opacity: 0;
     margin-left: 6px;
     transition: opacity 0.15s ease;
-    font-size: .875rem;
+    font-size: var(--font-size-xs);
 }
 
 .dropdown-menu-column a.external-link:hover::after {
@@ -161,53 +161,53 @@
 
 
 .hero-container-head {
-    margin-top: 116px;
+    margin-top: var(--spacing-hero-top);
     /* max-width: 50%; */
 
 }
 
 
 .hero-container-head h1 {
-    font-size: 1.625rem;
+    font-size: var(--font-size-xl);
     font-weight: 400;
     text-wrap: balance;
-    margin-bottom: 20px;
+    margin-bottom: var(--spacing-base);
 }
 
 
 .hero-container-image img {
     width: 100%;
     height: 690px;
-    border-radius: 4px;
-    margin-top: 60px;
+    border-radius: var(--size-border-radius);
+    margin-top: var(--spacing-xl);
 }
 
 /* -------------------------------- */
 
 
 .hero-container-collabration {
-    margin-top: 60px ;
+    margin-top: var(--spacing-xl);
 
 }
 
 .hero-container-collabration h5 {
     text-align: center;
-    margin-bottom: 20px;
-    font-size: .875rem;
+    margin-bottom: var(--spacing-base);
+    font-size: var(--font-size-xs);
     font-weight: 400;
 }
 
 
 .hero-container-brand-logos {
     display: flex;
-    gap: 12px;
+    gap: var(--spacing-md);
 }
 
 .hero-container-brand-logos-card {
-    background-color: #1b1913;
+    background-color: var(--color-theme-card-hex);
     height: 6.25rem;
     width: 100%;
-    border-radius: 4px;
+    border-radius: var(--size-border-radius);
     align-items: center;
     display: flex;
     justify-content: center;
@@ -222,19 +222,19 @@
 /* -------------------------------- */
 
 .hero-container-agent {
-    background-color: #1b1913;
+    background-color: var(--color-theme-card-hex);
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 20px;
-    margin-top: 100px;
+    padding: var(--spacing-base);
+    margin-top: var(--spacing-2xl);
     overflow: hidden;
-    gap: 40px;
-    border-radius: 4px;
+    gap: var(--spacing-lg);
+    border-radius: var(--size-border-radius);
 }
 
 .hero-container-agent:hover {
-    background-color: #1d1d15c2;
+    background-color: var(--color-hover-overlay);
 }
 
 
@@ -243,39 +243,39 @@
 }
 
 .hero-container-agent-left h3 {
-    font-size: 1.375rem;
+    font-size: var(--font-size-lg);
     line-height: 1.3;
     font-weight: 400;
     letter-spacing: -.005em;
 }
 
 .hero-container-agent-left h3:nth-child(2) {
-    font-size: 1.375rem;
+    font-size: var(--font-size-lg);
     line-height: 1.3;
     font-weight: 400;
     letter-spacing: -.005em;
-    color: color-mix(in oklab, #edecec 60%, transparent);
+    color: color-mix(in oklab, var(--color-theme-fg) 60%, transparent);
     margin-bottom: 16px;
 }
 
 
 .btn-cta {
-    color: #f54e00;
-    background-color: #0000;
+    color: var(--color-accent);
+    background-color: var(--color-transparent);
     cursor: pointer;
 }
 
 
 .hero-container-agent-right {
     overflow: hidden;
-    border-radius: 4px;
+    border-radius: var(--size-border-radius);
 
 }
 
 .hero-container-agent-right img {
     width: 100%;
     height: 640px;
-    border-radius: 4px;
+    border-radius: var(--size-border-radius);
 }
 
 
@@ -286,10 +286,10 @@
 
 
 .hero-container-testimonials h2 {
-    margin-top: 140px;
+    margin-top: var(--spacing-3xl);
     text-align: center;
     margin-bottom: 30px;
-    font-size: 2.25rem;
+    font-size: var(--font-size-2xl);
     font-size: 400;
     line-height: 1.2;
     letter-spacing: -.02em;
@@ -299,21 +299,21 @@
 .hero-container-testimonials-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
-    gap: 20px;
+    gap: var(--spacing-base);
     width: 100%;
     align-items: stretch;
 }
 
 .hero-container-testimonials-grid .cards {
-    background-color: #1b1913;
-    border-radius: 4px;
-    padding: 20px;
+    background-color: var(--color-theme-card-hex);
+    border-radius: var(--size-border-radius);
+    padding: var(--spacing-base);
     display: flex;
     flex-direction: column;
 }
 
 .cards p {
-    font-size: 1rem;
+    font-size: var(--font-size-base);
     line-height: 1.5;
     font-weight: 400;
     letter-spacing: .005em;
@@ -333,12 +333,12 @@
 .card-footer img {
     width: 42px;
     height: 42px;
-    border-radius: 4px;
+    border-radius: var(--size-border-radius);
     margin-right: 10px;
 }
 
 .card-footer-details p {
-    font-size: .875rem;
+    font-size: var(--font-size-xs);
     line-height: 1.5;
     font-weight: 400;
     letter-spacing: .01em;
@@ -353,11 +353,11 @@
 /* --------------------------------------------- */
 
 .hero-container-new-features {
-    margin-top: 140px;
+    margin-top: var(--spacing-3xl);
 }
 
 .hero-container-new-features h2 {
-    font-size: 1.625rem;   
+    font-size: var(--font-size-xl);   
     font-weight: 400;
     line-height: 1.25;
     letter-spacing: -.0125em;
@@ -367,21 +367,21 @@
 .hero-container-new-features-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
+    gap: var(--spacing-base);
     width: 100%;
     align-items: stretch;
 }
 
 .hero-container-new-features-card {
-    background-color: #1b1913;
-    border-radius: 4px;
-    padding: 20px;
+    background-color: var(--color-theme-card-hex);
+    border-radius: var(--size-border-radius);
+    padding: var(--spacing-base);
     display: flex;
     flex-direction: column;
 }
 
 .hero-container-new-features-card h3 {
-    font-size: 1rem;
+    font-size: var(--font-size-base);
     font-weight: 400;
     line-height: 1.5;
     letter-spacing: .005em;
@@ -389,32 +389,32 @@
 }
 
 .hero-container-new-features-card p {
-    font-size: 1rem;
+    font-size: var(--font-size-base);
     line-height: 1.5;
     font-weight: 400;
     letter-spacing: .005em;
-    color: color-mix(in oklab, #edecec 60%,transparent);
-    margin-bottom: 20px;
+    color: color-mix(in oklab, var(--color-theme-fg) 60%,transparent);
+    margin-bottom: var(--spacing-base);
 }
 
 .btn-tertiary {
-    color: #f54e00;
+    color: var(--color-accent);
     background-color: transparent;
     cursor: pointer;
-    font-size: 1rem;
+    font-size: var(--font-size-base);
     display: inline-flex;
     align-items: center;
-    margin-bottom: 20px;
+    margin-bottom: var(--spacing-base);
 }
 
 .btn-tertiary:hover {
-    color: color-mix(in oklab, #f54e00 80%, transparent);
+    color: color-mix(in oklab, var(--color-accent) 80%, transparent);
 }
 
 .card-placeholder {
     flex: 1;
-    background: linear-gradient(to bottom, color-mix(in oklab, #edecec 5%, transparent), #1b1913);
-    border-radius: 4px;
+    background: linear-gradient(to bottom, color-mix(in oklab, var(--color-theme-fg) 5%, transparent), var(--color-theme-card-hex));
+    border-radius: var(--size-border-radius);
     min-height: 360px;
     overflow: hidden;
 }
@@ -430,30 +430,30 @@
 
 
 .hero-container-changelog {
-    margin-top: 140px;
+    margin-top: var(--spacing-3xl);
 }
 
 .hero-container-changelog h2 {
-    font-size: 1.625rem;
+    font-size: var(--font-size-xl);
     font-weight: 400;
     line-height: 1.25;
     letter-spacing: -.0125em;
-    margin-bottom: 20px;
+    margin-bottom: var(--spacing-base);
 }
 
 .hero-container-changelog-grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    gap: 20px;
+    gap: var(--spacing-base);
     width: 100%;
     align-items: stretch;
-    margin-bottom: 20px;
+    margin-bottom: var(--spacing-base);
 }
 
 .hero-container-changelog-card {
-    background-color: #1b1913;
-    border-radius: 4px;
-    padding: 20px;
+    background-color: var(--color-theme-card-hex);
+    border-radius: var(--size-border-radius);
+    padding: var(--spacing-base);
     display: flex;
     flex-direction: column;
 }
@@ -467,20 +467,20 @@
 }
 
 .version-label {
-    font-size: .875rem;
+    font-size: var(--font-size-xs);
     font-weight: 400;
     line-height: 1.5;
     letter-spacing: .005em;
     border: 1px solid;
-    border-radius: 3.40282e38px;
+    border-radius: var(--size-border-radius-pill);
     padding: .28em .65em .29em;
     white-space: nowrap;
     line-height: 1;
-    color: color-mix(in oklab, #edecec 60%, transparent);
+    color: color-mix(in oklab, var(--color-theme-fg) 60%, transparent);
 }
 
 .date-label {
-     font-size: 1rem;
+     font-size: var(--font-size-base);
     font-weight: 400;
     line-height: 1.5;
     letter-spacing: .005em;
@@ -488,7 +488,7 @@
 }
 
 .hero-container-changelog-card p {
-    font-size: 1rem;
+    font-size: var(--font-size-base);
     line-height: 1.5;
     font-weight: 400;
     letter-spacing: .005em;
@@ -499,21 +499,21 @@
 /* ................................................. */
 
 .hero-containe-recent-highlights {
-    margin-top: 140px;
+    margin-top: var(--spacing-3xl);
     display: flex;
-    gap: 40px;
+    gap: var(--spacing-lg);
     align-items: flex-start;
-    padding: 100px 0;
+    padding: var(--spacing-2xl) 0;
 }
 
 .hero-containe-recent-highlights-container {
-    background-color: #1b1913;
+    background-color: var(--color-theme-card-hex);
 }
 
 
 
 .hero-containe-recent-highlights h2 {
-    font-size: 1rem;
+    font-size: var(--font-size-base);
     font-weight: 400;
     line-height: 1.5;
     letter-spacing: .005em;
@@ -525,59 +525,59 @@
     flex: 1;
     display: flex;
     flex-direction: column;
-    gap: 20px;
+    gap: var(--spacing-base);
 }
 
 .placeholder-image {
     flex-shrink: 0;
     width: 300px;
-    border-radius: 4px;
+    border-radius: var(--size-border-radius);
     min-height: 400px;
 }
 
 .hero-containe-recent-highlights-card {
-    background-color: #201e18;
-    border-radius: 4px;
-    padding: 20px;
+    background-color: var(--color-theme-card-02-hex);
+    border-radius: var(--size-border-radius);
+    padding: var(--spacing-base);
     display: flex;
     flex-direction: column;
 }
 
 .hero-containe-recent-highlights-card h3 {
-    font-size: 1rem;
+    font-size: var(--font-size-base);
     font-weight: 400;
     line-height: 1.5;
     letter-spacing: .005em;
     color: var(--color-theme-fg);
-    margin-bottom: 8px;
+    margin-bottom: var(--spacing-sm);
 }
 
 .hero-containe-recent-highlights-card p {
-    font-size: 1rem;
+    font-size: var(--font-size-base);
     line-height: 1.5;
     font-weight: 400;
     letter-spacing: .005em;
-    color: color-mix(in oklab, #edecec 60%,transparent);
-    margin-bottom: 12px;
+    color: color-mix(in oklab, var(--color-theme-fg) 60%,transparent);
+    margin-bottom: var(--spacing-md);
 }
 
 .card-meta {
     display: flex;
     align-items: center;
-    gap: 8px;
-    font-size: .875rem;
+    gap: var(--spacing-sm);
+    font-size: var(--font-size-xs);
     line-height: 1.5;
     font-weight: 400;
     letter-spacing: .005em;
 }
 
 .card-meta span {
-    color: color-mix(in oklab, #edecec 60%,transparent);
+    color: color-mix(in oklab, var(--color-theme-fg) 60%,transparent);
 }
 
 
 .hero-containe-recent-highlights-content .btn-tertiary {
-    margin-top: 4px;
+    margin-top: var(--spacing-xs);
 }
 
 
@@ -589,12 +589,12 @@
     justify-content: center;
     align-items: center;
     flex-direction: column;
-    gap: 20px;
+    gap: var(--spacing-base);
 }
 
 
 .hero-containe-cta-container h3 {
-    font-size: 4.5rem;
+    font-size: var(--font-size-3xl);
     font-weight: 400;
     line-height: 1.1;
     letter-spacing: -.01em;
@@ -604,31 +604,31 @@
 /* ................................................. */
 
 .footer-container {
-    padding-top: 60px;
-    padding-bottom: 40px;
-    background-color: #1b1913;
+    padding-top: var(--spacing-xl);
+    padding-bottom: var(--spacing-lg);
+    background-color: var(--color-theme-card-hex);
 }
 
 .footer-links {
     display: grid;
     grid-template-columns: repeat(5, 1fr);
-    gap: 40px;
-    margin-bottom: 60px;
+    gap: var(--spacing-lg);
+    margin-bottom: var(--spacing-xl);
 }
 
 .footer-column h4 {
-    font-size: .875rem;
+    font-size: var(--font-size-xs);
     font-weight: 400;
     line-height: 1.2;
     letter-spacing: .005em;
     margin-bottom: 16px;
-    color: color-mix(in oklab, #edecec 60%,transparent);
+    color: color-mix(in oklab, var(--color-theme-fg) 60%, transparent);
 }
 
 .footer-column ul {
     display: flex;
     flex-direction: column;
-    gap: 12px;
+    gap: var(--spacing-md);
 }
 
 
@@ -648,21 +648,21 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding-top: 40px;
+    padding-top: var(--spacing-lg);
 }
 
 .footer-bottom-left {
     display: flex;
     align-items: center;
-    gap: 20px;
-    font-size: .875rem;
+    gap: var(--spacing-base);
+    font-size: var(--font-size-xs);
     line-height: 1.5;
     font-weight: 400;
     letter-spacing: .005em;
 }
 
 .footer-bottom-left span {
-    color: color-mix(in oklab, #edecec 60%,transparent);
+    color: color-mix(in oklab, var(--color-theme-fg) 60%, transparent);
 }
 
 
@@ -687,19 +687,19 @@
 
 
 .hero-container-footer {
-    background-color: #1b1913;
+    background-color: var(--color-theme-card-hex);
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 20px;
-    margin-top: 100px;
+    padding: var(--spacing-base);
+    margin-top: var(--spacing-2xl);
     overflow: hidden;
-    gap: 40px;
-    border-radius: 4px;
+    gap: var(--spacing-lg);
+    border-radius: var(--size-border-radius);
 }
 
 .hero-container-footer:hover {
-    background-color: #1d1d15c2;
+    background-color: var(--color-hover-overlay);
 }
 
 
@@ -708,18 +708,18 @@
 }
 
 .hero-container-footer-left h3 {
-    font-size: 1.375rem;
+    font-size: var(--font-size-lg);
     line-height: 1.3;
     font-weight: 400;
     letter-spacing: -.005em;
-    margin-bottom: 20px;
+    margin-bottom: var(--spacing-base);
 }
 
 
 
 .btn-cta {
-    color: #f54e00;
-    background-color: #0000;
+    color: var(--color-accent);
+    background-color: var(--color-transparent);
     cursor: pointer;
 }
 
@@ -727,14 +727,14 @@
 .hero-container-footer-right {
     
     overflow: hidden;
-    border-radius: 4px;
+    border-radius: var(--size-border-radius);
 
 }
 
 .hero-container-footer-right img {
     width: 100%;
     height: 460px;
-    border-radius: 4px;
+    border-radius: var(--size-border-radius);
 }
 
 
@@ -745,7 +745,7 @@
 .footer-bottom-right {
     display: flex;
     align-items: center;
-    gap: 12px;
+    gap: var(--spacing-md);
 }
 
 .footer-theme-group {
@@ -766,7 +766,7 @@
     align-items: center;
     justify-content: center;
     color: color-mix(in oklab, var(--color-theme-fg) 60%, transparent);
-    transition: all 0.2s;
+    transition: all var(--transition-fast);
 }
 
 .footer-theme-btn svg {
@@ -793,16 +793,16 @@
     background-color: color-mix(in oklab, var(--color-theme-fg) 5%, transparent);
     border: 1px solid color-mix(in oklab, var(--color-theme-fg) 20%, transparent);
     border-radius: 50px;
-    padding: 6px 12px;
+    padding: 6px var(--spacing-md);
     cursor: pointer;
     display: inline-flex;
     align-items: center;
-    gap: 8px;
-    font-size: .875rem;
+    gap: var(--spacing-sm);
+    font-size: var(--font-size-xs);
     line-height: 1.5;
     font-weight: 400;
     letter-spacing: .005em;
-    transition: all 0.2s;
+    transition: all var(--transition-fast);
 }
 
 .footer-btn:hover {
